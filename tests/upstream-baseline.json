@@ -1,0 +1,343 @@
+{
+  "AdvertisingLite_rules_d6bbadfd97bae903.list": {
+    "count": 185346,
+    "hits": {
+      "DOMAIN,ad.doubleclick.net": "f2f46f37ed3e52cd55d53046",
+      "DOMAIN,ad.qq.com": "261201812a951f3d1f67f3ca",
+      "DOMAIN,adash.m.taobao.com": "023d5faf7562bac175b96518",
+      "DOMAIN,gdt.qq.com": "d6452ef3528a20cc22c0103b",
+      "DOMAIN,googleads.g.doubleclick.net": "ae03574d4535b0d1968c9a18",
+      "DOMAIN,hm.baidu.com": "52d1c7d5a8f8dd9a0379d444",
+      "DOMAIN,pagead2.googlesyndication.com": "17cfedbde7126449b7f069e0",
+      "DOMAIN,pubads.g.doubleclick.net": "19dc84f65d75b6a246f419ac",
+      "DOMAIN,securepubads.g.doubleclick.net": "48855702a3e946c371ac61fa",
+      "DOMAIN,www.google-analytics.com": "b27571b4b586d5153f358129",
+      "DOMAIN-SUFFIX,chatglm.cn": "acdc480902500417f5be3b37",
+      "DOMAIN-SUFFIX,datadoghq.com": "d9cd99e73026ce4a145b52e3"
+    },
+    "keywords": "85b73a31c2545903e07d093b",
+    "special": "b013a5c04b9395b75a1d8c11"
+  },
+  "Amazon_rules_43c1ed53ad795d00.list": {
+    "count": 284,
+    "hits": {},
+    "keywords": "c1a3e257d7f3f4993f43d05b",
+    "special": "1962c9ceee35b1c0a88c58cc"
+  },
+  "AppleMusic_rules_bd777e9454bcae79.list": {
+    "count": 18,
+    "hits": {},
+    "keywords": "e3b0c44298fc1c149afbf4c8",
+    "special": "e3b0c44298fc1c149afbf4c8"
+  },
+  "Apple_rules_50be57f093bd1fff.list": {
+    "count": 1956,
+    "hits": {
+      "DOMAIN,appldnld.apple.com": "acda280f78ecb82abcc79556",
+      "DOMAIN,swcdn.apple.com": "b66bef4a95a43ab7f6d9d096",
+      "DOMAIN,swdist.apple.com": "667b14cda2884ca0b80763eb",
+      "DOMAIN,swdownload.apple.com": "85529b772931a5365f9f66ba",
+      "DOMAIN,updates-http.cdn-apple.com": "80e1c8efd87683e89bbfcadf",
+      "DOMAIN,updates.cdn-apple.com": "fc8e711f29aa2dcc427c61e8",
+      "DOMAIN-SUFFIX,apple.com.cn": "94cbb504a46b12aff19812a3",
+      "DOMAIN-SUFFIX,apzones.com": "4730572fa5c1dc0658b1137f",
+      "DOMAIN-SUFFIX,icloud-content.com.cn": "048268fa1f5ad03faa17aa9d",
+      "DOMAIN-SUFFIX,icloud.com.cn": "4d4619f739dbc1193201cdf5"
+    },
+    "keywords": "af4a174400f412f048d29af1",
+    "special": "d9bb4b75672f2a7e1144d611"
+  },
+  "Baidu_rules_a71eeb92ed681877.list": {
+    "count": 337,
+    "hits": {
+      "DOMAIN,ernie.baidu.com": "fff24d678912c4acc27fc608",
+      "DOMAIN,hm.baidu.com": "79a228965d1cc55fb1de2042",
+      "DOMAIN,qianfan.baidubce.com": "e889392c28783cda54b10f9e",
+      "DOMAIN,yiyan.baidu.com": "fff24d678912c4acc27fc608"
+    },
+    "keywords": "e3b0c44298fc1c149afbf4c8",
+    "special": "e3b0c44298fc1c149afbf4c8"
+  },
+  "BiliBili_rules_2465ea6448cc4fe0.list": {
+    "count": 127,
+    "hits": {},
+    "keywords": "e3b0c44298fc1c149afbf4c8",
+    "special": "4a0da33941eefcc5a9cb04f2"
+  },
+  "China_rules_25adbc0394103807.list": {
+    "count": 10367,
+    "hits": {
+      "DOMAIN,ad.qq.com": "d5692c79510b18557f3e0277",
+      "DOMAIN,adash.m.taobao.com": "4871bccf8f6d45fa0bf8c0ae",
+      "DOMAIN,ai.youdao.com": "a532b40b64e05025ddbf6f4b",
+      "DOMAIN,aicloud-fe.ydstatic.com": "617e58bf88f3873d807107bd",
+      "DOMAIN,api.hunyuan.cloud.tencent.com": "ea510d9de0dba0ca525257ce",
+      "DOMAIN,api.minimaxi.com": "47c6c0b77198e64128c1ed9a",
+      "DOMAIN,ark.cn-beijing.volces.com": "dea6caf669a5c62ada1a401d",
+      "DOMAIN,bailian.console.aliyun.com": "3361d4410b79006c5ee95ede",
+      "DOMAIN,cn-hongkong.dashscope.aliyuncs.com": "3361d4410b79006c5ee95ede",
+      "DOMAIN,dashscope-intl.aliyuncs.com": "3361d4410b79006c5ee95ede",
+      "DOMAIN,dashscope-us.aliyuncs.com": "3361d4410b79006c5ee95ede",
+      "DOMAIN,dashscope.aliyuncs.com": "3361d4410b79006c5ee95ede",
+      "DOMAIN,ernie.baidu.com": "72630afe2df56c48759e995c",
+      "DOMAIN,gdt.qq.com": "d5692c79510b18557f3e0277",
+      "DOMAIN,hm.baidu.com": "72630afe2df56c48759e995c",
+      "DOMAIN,hunyuan.tencentcloudapi.com": "2343f8ccce3348661b728386",
+      "DOMAIN,officecdn-microsoft-com.akamaized.net": "ef14d6abf52da6af87cbabc5",
+      "DOMAIN,officecdn.microsoft.com": "ef14d6abf52da6af87cbabc5",
+      "DOMAIN,officecdnmac.microsoft.com": "ef14d6abf52da6af87cbabc5",
+      "DOMAIN,openapi.youdao.com": "a532b40b64e05025ddbf6f4b",
+      "DOMAIN,qanything.youdao.com": "a532b40b64e05025ddbf6f4b",
+      "DOMAIN,qianfan.baidubce.com": "72630afe2df56c48759e995c",
+      "DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com": "a7fcc19271c12d820daf30f1",
+      "DOMAIN,tokenplan.youdao.com": "a532b40b64e05025ddbf6f4b",
+      "DOMAIN,yiyan.baidu.com": "72630afe2df56c48759e995c",
+      "DOMAIN,yuanqi.tencent.com": "ea510d9de0dba0ca525257ce",
+      "DOMAIN-SUFFIX,ap-northeast-1.maas.aliyuncs.com": "3361d4410b79006c5ee95ede",
+      "DOMAIN-SUFFIX,ap-southeast-1.maas.aliyuncs.com": "3361d4410b79006c5ee95ede",
+      "DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com": "3361d4410b79006c5ee95ede",
+      "DOMAIN-SUFFIX,cn-hongkong.maas.aliyuncs.com": "3361d4410b79006c5ee95ede",
+      "DOMAIN-SUFFIX,eu-central-1.maas.aliyuncs.com": "3361d4410b79006c5ee95ede",
+      "DOMAIN-SUFFIX,hunyuan.tencent.com": "ea510d9de0dba0ca525257ce",
+      "DOMAIN-SUFFIX,kimi.com": "5b00752ea178a29addf8d805",
+      "DOMAIN-SUFFIX,qianwen.aliyun.com": "3361d4410b79006c5ee95ede",
+      "DOMAIN-SUFFIX,qianwen.com": "f9f5aeb54844b1e502756f61",
+      "DOMAIN-SUFFIX,tongyi.aliyun.com": "3361d4410b79006c5ee95ede",
+      "DOMAIN-SUFFIX,tongyi.com": "69d291b4b68ad9604305b789",
+      "DOMAIN-SUFFIX,trae-api-sg.mchost.guru": "248f9e213993b7d7acf5dc9d",
+      "DOMAIN-SUFFIX,us-east-1.maas.aliyuncs.com": "3361d4410b79006c5ee95ede",
+      "DOMAIN-SUFFIX,yuanbao.tencent.com": "ea510d9de0dba0ca525257ce",
+      "DOMAIN-SUFFIX,zhipucn.com": "6909a80a7acd2ba455d2d312"
+    },
+    "keywords": "2ff04be8f2997b1ad65db173",
+    "special": "7a4f18ad0efa74346c08e439"
+  },
+  "Disney_rules_2b565301c4989fb0.list": {
+    "count": 250,
+    "hits": {
+      "DOMAIN-SUFFIX,sentry.io": "83d9bf774afcb889a7faedf8"
+    },
+    "keywords": "e3b0c44298fc1c149afbf4c8",
+    "special": "ef75f00261b1d72fd39611fd"
+  },
+  "DouBan_rules_d666a16fcf11425c.list": {
+    "count": 3,
+    "hits": {},
+    "keywords": "e3b0c44298fc1c149afbf4c8",
+    "special": "e3b0c44298fc1c149afbf4c8"
+  },
+  "DouYin_rules_b3dc4221b07a0f28.list": {
+    "count": 90,
+    "hits": {},
+    "keywords": "e3b0c44298fc1c149afbf4c8",
+    "special": "e3b0c44298fc1c149afbf4c8"
+  },
+  "Facebook_rules_d466caed63d7550c.list": {
+    "count": 592,
+    "hits": {},
+    "keywords": "8ef22fac7dd2dccff5aa32fe",
+    "special": "e3b0c44298fc1c149afbf4c8"
+  },
+  "GitHub_rules_02fb1aed89680882.list": {
+    "count": 74,
+    "hits": {},
+    "keywords": "c0b0109d9439de57fe3cf03a",
+    "special": "e3b0c44298fc1c149afbf4c8"
+  },
+  "GlobalAI_rules_7591fffa97b1e679.list": {
+    "count": 470,
+    "hits": {
+      "DOMAIN,ai.youdao.com": "1fae7db59c6303a697d6efa3",
+      "DOMAIN,aicloud-fe.ydstatic.com": "f0476d693f85f3909c0a67e6",
+      "DOMAIN,api.cloudflare.com": "5d51ebb074313dbafd7296e1",
+      "DOMAIN,api.hunyuan.cloud.tencent.com": "5e466ad7cf2ee1f721946728",
+      "DOMAIN,api.minimaxi.com": "58b55f9a63fd11955fb063e0",
+      "DOMAIN,ark.cn-beijing.volces.com": "4ea0d0fd3e87e9a821b944c9",
+      "DOMAIN,bailian.console.aliyun.com": "deb3eb0bfd93b9619e6a4f01",
+      "DOMAIN,dashscope.aliyuncs.com": "5ad244fad008dd275df40c67",
+      "DOMAIN,ernie.baidu.com": "5c9d4254f45212b03b9a3517",
+      "DOMAIN,hunyuan.tencentcloudapi.com": "0b71ef99204e0cc87cd2053e",
+      "DOMAIN,o207216.ingest.sentry.io": "7ba2a30fe1c2029aea6fc1c3",
+      "DOMAIN,o33249.ingest.sentry.io": "7ba2a30fe1c2029aea6fc1c3",
+      "DOMAIN,openapi.youdao.com": "bf5fe0c0ce2d4bc3a3dbd5ba",
+      "DOMAIN,qanything.youdao.com": "6fa3fdac1c2f35b18de45b94",
+      "DOMAIN,qianfan.baidubce.com": "23e041714dddfae0663ddc1b",
+      "DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com": "eb2a8f88b8ebe384ef58a07e",
+      "DOMAIN,tokenplan.youdao.com": "488b8f0eae1f60f0b7b715bf",
+      "DOMAIN,yiyan.baidu.com": "7ec75beaf82365384317c712",
+      "DOMAIN,yuanqi.tencent.com": "5b4f484d6c39b0e74c6730dc",
+      "DOMAIN-SUFFIX,bigmodel.cn": "abcf7e890c2069b3074726c1",
+      "DOMAIN-SUFFIX,chatglm.cn": "f01ed693e2a33c3e314aca4b",
+      "DOMAIN-SUFFIX,coze.cn": "271e47e6c114be10a34175f8",
+      "DOMAIN-SUFFIX,cozebaas.cn": "986b861bf4dd6152b8a8b92d",
+      "DOMAIN-SUFFIX,cozefn.cn": "58ce56ef6a4d207f5d7e831b",
+      "DOMAIN-SUFFIX,cozeide.cn": "ec72d3c870226058e870c37b",
+      "DOMAIN-SUFFIX,datadoghq.com": "4a34d942bc6785511bfd9ce2",
+      "DOMAIN-SUFFIX,hunyuan.tencent.com": "bdd925113b6d6db8227a0336",
+      "DOMAIN-SUFFIX,intercom.io": "4fa7065ad95238a4ae4671cf",
+      "DOMAIN-SUFFIX,intercomcdn.com": "1a7e5a73b74da80ec1acdbbe",
+      "DOMAIN-SUFFIX,kimi.com": "5b00752ea178a29addf8d805",
+      "DOMAIN-SUFFIX,marscode.cn": "29489047fe8ca0d331948155",
+      "DOMAIN-SUFFIX,marscode.com": "0feb391c9fa237fbed74452e",
+      "DOMAIN-SUFFIX,marscode.com.cn": "c48d536e50bce6d89af49168",
+      "DOMAIN-SUFFIX,modelscope.cn": "bc6bf1dd71acde16810a3401",
+      "DOMAIN-SUFFIX,moonshot.cn": "64d56484b843e4520d8ec08c",
+      "DOMAIN-SUFFIX,qianwen.aliyun.com": "b3611aa1e7dca6afacad072a",
+      "DOMAIN-SUFFIX,qianwen.com": "f9f5aeb54844b1e502756f61",
+      "DOMAIN-SUFFIX,qoder.cn": "d4f0ae871183d2a549ff1463",
+      "DOMAIN-SUFFIX,qoder.com.cn": "b152858784b4e3751f4454e7",
+      "DOMAIN-SUFFIX,sentry.io": "7ba2a30fe1c2029aea6fc1c3",
+      "DOMAIN-SUFFIX,siliconflow.cn": "08c21596a438a8c85812266f",
+      "DOMAIN-SUFFIX,stripe.com": "82c2118735622b7659689ccd",
+      "DOMAIN-SUFFIX,tongyi.aliyun.com": "0b9b10514c54bb36030cf539",
+      "DOMAIN-SUFFIX,tongyi.com": "69d291b4b68ad9604305b789",
+      "DOMAIN-SUFFIX,trae-api-sg.mchost.guru": "c0a8ecc86a5b82c2ba1a9ef7",
+      "DOMAIN-SUFFIX,trae.ai": "604f3a29a5afa323e23e0bd9",
+      "DOMAIN-SUFFIX,trae.cn": "e095cdcd2ff7048d43b69fce",
+      "DOMAIN-SUFFIX,trae.com.cn": "d591c13c2bfc1f4e4e96508c",
+      "DOMAIN-SUFFIX,yuanbao.tencent.com": "7648c52eec66d2134cc6d281",
+      "DOMAIN-SUFFIX,zhipuai.cn": "b2a6c906666e17e75e2b92b0",
+      "DOMAIN-SUFFIX,zhipucn.com": "6909a80a7acd2ba455d2d312"
+    },
+    "keywords": "ceabeba5f59268cfd5c96b1a",
+    "special": "2edfe9c1dd849f09e4e2a007"
+  },
+  "Global_rules_b5f3bb33d8a4698a.list": {
+    "count": 22169,
+    "hits": {
+      "DOMAIN,api.cloudflare.com": "4dbffca3e82bde77fc252956",
+      "DOMAIN,appldnld.apple.com": "680f752dc7ec614c08d6c013",
+      "DOMAIN,googleads.g.doubleclick.net": "d1d06bc928b8983dc8dd9ce3",
+      "DOMAIN,o207216.ingest.sentry.io": "7b80a6ace400215a03a72b5e",
+      "DOMAIN,o33249.ingest.sentry.io": "7b80a6ace400215a03a72b5e",
+      "DOMAIN,officecdn-microsoft-com.akamaized.net": "93fa3fb728e41be9354a4a4b",
+      "DOMAIN,pagead2.googlesyndication.com": "d1d06bc928b8983dc8dd9ce3",
+      "DOMAIN,swcdn.apple.com": "680f752dc7ec614c08d6c013",
+      "DOMAIN,swdist.apple.com": "680f752dc7ec614c08d6c013",
+      "DOMAIN,swdownload.apple.com": "680f752dc7ec614c08d6c013",
+      "DOMAIN,www.google-analytics.com": "d1d06bc928b8983dc8dd9ce3",
+      "DOMAIN-SUFFIX,apzones.com": "4730572fa5c1dc0658b1137f",
+      "DOMAIN-SUFFIX,datadoghq.com": "56015d63b7868b75a92e7e9f",
+      "DOMAIN-SUFFIX,intercom.io": "4fa7065ad95238a4ae4671cf",
+      "DOMAIN-SUFFIX,intercomcdn.com": "1a7e5a73b74da80ec1acdbbe",
+      "DOMAIN-SUFFIX,marscode.com": "0feb391c9fa237fbed74452e",
+      "DOMAIN-SUFFIX,sentry.io": "7b80a6ace400215a03a72b5e",
+      "DOMAIN-SUFFIX,stripe.com": "82c2118735622b7659689ccd",
+      "DOMAIN-SUFFIX,trae-api-sg.mchost.guru": "058fbadbb26a698bbcfe8427",
+      "DOMAIN-SUFFIX,trae.ai": "db450b9ab530193a3958ab7d"
+    },
+    "keywords": "6ce81d850dc4122b0e5f3d18",
+    "special": "83e3694082e244b5f50a02f3"
+  },
+  "Google_rules_0804a8c31c599a1e.list": {
+    "count": 1147,
+    "hits": {
+      "DOMAIN,ad.doubleclick.net": "fd0fdd625b94581524422338",
+      "DOMAIN,googleads.g.doubleclick.net": "441cef0a035dbb16daabaca0",
+      "DOMAIN,pagead2.googlesyndication.com": "cc30531fa86dd3ace4b5df45",
+      "DOMAIN,pubads.g.doubleclick.net": "fd0fdd625b94581524422338",
+      "DOMAIN,securepubads.g.doubleclick.net": "fd0fdd625b94581524422338",
+      "DOMAIN,www.google-analytics.com": "71b4cbb1b2fa1fbe3eab7cd7"
+    },
+    "keywords": "60606840bd783aaced4916d5",
+    "special": "4b03e5a99d2df8bfad037047"
+  },
+  "HBO_rules_969e49342837689c.list": {
+    "count": 95,
+    "hits": {},
+    "keywords": "e3b0c44298fc1c149afbf4c8",
+    "special": "0da89363defd737ff510b834"
+  },
+  "Lan_rules_a7096f98ad43c9dc.list": {
+    "count": 173,
+    "hits": {},
+    "keywords": "e3b0c44298fc1c149afbf4c8",
+    "special": "e3b0c44298fc1c149afbf4c8"
+  },
+  "Microsoft_rules_7fd3d40967dabeef.list": {
+    "count": 918,
+    "hits": {
+      "DOMAIN,officecdn-microsoft-com.akamaized.net": "405d5ff4f074b7591e156d2a",
+      "DOMAIN,officecdn.microsoft.com": "06010e1e943157a5ea99c087",
+      "DOMAIN,officecdnmac.microsoft.com": "22ea6290d52e2bd33a10285f"
+    },
+    "keywords": "32339c6a6e269f091f18a395",
+    "special": "5490d9af30ff4c3239d2a9c3"
+  },
+  "NetEaseMusic_rules_4f571247a2bee4d7.list": {
+    "count": 52,
+    "hits": {},
+    "keywords": "e3b0c44298fc1c149afbf4c8",
+    "special": "a0b08c794a59c96fbc906535"
+  },
+  "Netflix_rules_56d52a775e1c2240.list": {
+    "count": 1620,
+    "hits": {},
+    "keywords": "661aad488fae6f40947cb0c6",
+    "special": "b2c2c39e07fefafdfabf438a"
+  },
+  "PayPal_rules_e33777c2ef792abd.list": {
+    "count": 248,
+    "hits": {},
+    "keywords": "afe4d16f403a383f07814bbe",
+    "special": "c9f9a16ab9498e4db55ee7cb"
+  },
+  "Sina_rules_5d3286375d7b94e6.list": {
+    "count": 142,
+    "hits": {},
+    "keywords": "aac9dbea27ad908dbda8d68a",
+    "special": "e3b0c44298fc1c149afbf4c8"
+  },
+  "Spotify_rules_f68f1309f01d1ad3.list": {
+    "count": 40,
+    "hits": {},
+    "keywords": "8dcad99d1c587a4bfb3bd715",
+    "special": "b489a1eb7a607f8fbe474a28"
+  },
+  "Telegram_rules_4acef626d1aec7ca.list": {
+    "count": 67,
+    "hits": {},
+    "keywords": "3f40462915a3e6026a4d7901",
+    "special": "bdca918147367280d4e10b21"
+  },
+  "TikTok_rules_f1418ba5f368c034.list": {
+    "count": 67,
+    "hits": {
+      "DOMAIN-SUFFIX,marscode.com": "0feb391c9fa237fbed74452e",
+      "DOMAIN-SUFFIX,trae-api-sg.mchost.guru": "1ec8bebd62a5fdb4c151505a",
+      "DOMAIN-SUFFIX,trae.ai": "604f3a29a5afa323e23e0bd9"
+    },
+    "keywords": "81944a5ba4aafa85b3795fb4",
+    "special": "8bc54a8a97b042e525200847"
+  },
+  "Twitter_rules_0924ca0971e18745.list": {
+    "count": 36,
+    "hits": {},
+    "keywords": "7352f353c460e74c7ae22695",
+    "special": "e3b0c44298fc1c149afbf4c8"
+  },
+  "WeChat_rules_5a1a50742ab40ca3.list": {
+    "count": 21,
+    "hits": {},
+    "keywords": "e3b0c44298fc1c149afbf4c8",
+    "special": "e3b0c44298fc1c149afbf4c8"
+  },
+  "XiaoHongShu_rules_ce24b09eca177197.list": {
+    "count": 12,
+    "hits": {},
+    "keywords": "e3b0c44298fc1c149afbf4c8",
+    "special": "e3b0c44298fc1c149afbf4c8"
+  },
+  "YouTube_rules_329ca26de78c21fe.list": {
+    "count": 189,
+    "hits": {},
+    "keywords": "24e6654bfd1ab85bebb1f721",
+    "special": "a22ba72654cdfb2720c2914b"
+  },
+  "Zhihu_rules_3be84b045c475c96.list": {
+    "count": 6,
+    "hits": {},
+    "keywords": "e3b0c44298fc1c149afbf4c8",
+    "special": "e3b0c44298fc1c149afbf4c8"
+  }
+}

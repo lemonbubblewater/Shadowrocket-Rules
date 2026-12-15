@@ -1,0 +1,185 @@
+# 每条规则前保留日期和用途。跨表顺序固定为 REJECT > AI > Global > China。
+
+# 广告和统计
+# 2026-12-15 | DoubleClick 广告请求
+DOMAIN,ad.doubleclick.net,REJECT
+# 2026-12-15 | Google 展示广告
+DOMAIN,googleads.g.doubleclick.net,REJECT
+# 2026-12-15 | Google 网页广告投放
+DOMAIN,pagead2.googlesyndication.com,REJECT
+# 2026-12-15 | Google 发布商广告
+DOMAIN,pubads.g.doubleclick.net,REJECT
+# 2026-12-15 | Google 发布商安全广告接口
+DOMAIN,securepubads.g.doubleclick.net,REJECT
+# 2026-12-15 | Google Analytics 网页统计
+DOMAIN,www.google-analytics.com,REJECT
+# 2026-12-15 | 百度统计
+DOMAIN,hm.baidu.com,REJECT
+# 2026-12-15 | 腾讯广告入口
+DOMAIN,ad.qq.com,REJECT
+# 2026-12-15 | 广点通广告
+DOMAIN,gdt.qq.com,REJECT
+# 2026-12-15 | 淘宝移动统计
+DOMAIN,adash.m.taobao.com,REJECT
+
+# AI 专属例外
+# 2026-12-15 | ChatGPT 错误上报，优先于通用 Sentry
+DOMAIN,o207216.ingest.sentry.io,AI
+# 2026-12-15 | ChatGPT 错误上报，优先于通用 Sentry
+DOMAIN,o33249.ingest.sentry.io,AI
+
+# 共享服务
+# 2026-12-15 | Stripe 支付接口
+DOMAIN-SUFFIX,stripe.com,Global
+# 2026-12-15 | Intercom 客服
+DOMAIN-SUFFIX,intercom.io,Global
+# 2026-12-15 | Intercom 静态资源
+DOMAIN-SUFFIX,intercomcdn.com,Global
+# 2026-12-15 | 通用 Sentry 监控，保留 AI 专属主机例外
+DOMAIN-SUFFIX,sentry.io,Global
+# 2026-12-15 | Datadog 监控
+DOMAIN-SUFFIX,datadoghq.com,Global
+# 2026-12-15 | Cloudflare 管理 API
+DOMAIN,api.cloudflare.com,Global
+
+# 海外开发工具
+# 2026-12-15 | Trae 国际版
+DOMAIN-SUFFIX,trae.ai,AI
+# 2026-12-15 | MarsCode 国际版
+DOMAIN-SUFFIX,marscode.com,AI
+# 2026-12-15 | Trae 新加坡 API
+DOMAIN-SUFFIX,trae-api-sg.mchost.guru,AI
+
+# 国内 AI
+# 2026-12-15 | Kimi 国内站
+DOMAIN-SUFFIX,kimi.com,China
+# 2026-12-15 | 月之暗面国内平台
+DOMAIN-SUFFIX,moonshot.cn,China
+# 2026-12-15 | 通义国内站
+DOMAIN-SUFFIX,tongyi.com,China
+# 2026-12-15 | 通义阿里云入口
+DOMAIN-SUFFIX,tongyi.aliyun.com,China
+# 2026-12-15 | 腾讯元宝
+DOMAIN-SUFFIX,yuanbao.tencent.com,China
+# 2026-12-15 | 腾讯混元
+DOMAIN-SUFFIX,hunyuan.tencent.com,China
+# 2026-12-15 | 腾讯混元云 API
+DOMAIN,hunyuan.tencentcloudapi.com,China
+# 2026-12-15 | 腾讯混元服务接口
+DOMAIN,api.hunyuan.cloud.tencent.com,China
+# 2026-12-15 | 智谱清言
+DOMAIN-SUFFIX,chatglm.cn,China
+# 2026-12-15 | 智谱国内平台
+DOMAIN-SUFFIX,zhipuai.cn,China
+# 2026-12-15 | 智谱国内资源
+DOMAIN-SUFFIX,zhipucn.com,China
+# 2026-12-15 | 扣子国内站
+DOMAIN-SUFFIX,coze.cn,China
+# 2026-12-15 | 扣子后端服务
+DOMAIN-SUFFIX,cozebaas.cn,China
+# 2026-12-15 | 扣子函数服务
+DOMAIN-SUFFIX,cozefn.cn,China
+# 2026-12-15 | 扣子开发环境
+DOMAIN-SUFFIX,cozeide.cn,China
+# 2026-12-15 | MiniMax 国内 API
+DOMAIN,api.minimaxi.com,China
+
+# 百炼与千问
+# 2026-12-15 | 千问国内站
+DOMAIN-SUFFIX,qianwen.com,China
+# 2026-12-15 | 千问阿里云入口
+DOMAIN-SUFFIX,qianwen.aliyun.com,China
+# 2026-12-15 | 百炼北京业务空间和试用域名
+DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com,China
+# 2026-12-15 | 百炼北京共享 API
+DOMAIN,dashscope.aliyuncs.com,China
+# 2026-12-15 | 百炼国内控制台
+DOMAIN,bailian.console.aliyun.com,China
+# 2026-12-15 | 百炼新加坡业务空间
+DOMAIN-SUFFIX,ap-southeast-1.maas.aliyuncs.com,AI
+# 2026-12-15 | 百炼美国业务空间
+DOMAIN-SUFFIX,us-east-1.maas.aliyuncs.com,AI
+# 2026-12-15 | 百炼香港业务空间
+DOMAIN-SUFFIX,cn-hongkong.maas.aliyuncs.com,AI
+# 2026-12-15 | 百炼东京业务空间
+DOMAIN-SUFFIX,ap-northeast-1.maas.aliyuncs.com,AI
+# 2026-12-15 | 百炼法兰克福业务空间
+DOMAIN-SUFFIX,eu-central-1.maas.aliyuncs.com,AI
+# 2026-12-15 | 百炼新加坡共享 API
+DOMAIN,dashscope-intl.aliyuncs.com,AI
+# 2026-12-15 | 百炼美国共享 API
+DOMAIN,dashscope-us.aliyuncs.com,AI
+# 2026-12-15 | 百炼香港共享 API
+DOMAIN,cn-hongkong.dashscope.aliyuncs.com,AI
+
+# 国内模型和开发平台
+# 2026-12-15 | 智谱开放平台
+DOMAIN-SUFFIX,bigmodel.cn,China
+# 2026-12-15 | 硅基流动国内站
+DOMAIN-SUFFIX,siliconflow.cn,China
+# 2026-12-15 | 魔搭国内站
+DOMAIN-SUFFIX,modelscope.cn,China
+# 2026-12-15 | Trae 国内站
+DOMAIN-SUFFIX,trae.cn,China
+# 2026-12-15 | Trae 国内备用域
+DOMAIN-SUFFIX,trae.com.cn,China
+# 2026-12-15 | MarsCode 国内站
+DOMAIN-SUFFIX,marscode.cn,China
+# 2026-12-15 | MarsCode 国内备用域
+DOMAIN-SUFFIX,marscode.com.cn,China
+# 2026-12-15 | Qoder 国内站
+DOMAIN-SUFFIX,qoder.cn,China
+# 2026-12-15 | Qoder 国内备用域
+DOMAIN-SUFFIX,qoder.com.cn,China
+# 2026-12-15 | 火山方舟北京
+DOMAIN,ark.cn-beijing.volces.com,China
+# 2026-12-15 | 文心一言
+DOMAIN,yiyan.baidu.com,China
+# 2026-12-15 | 文心模型服务
+DOMAIN,ernie.baidu.com,China
+# 2026-12-15 | 百度千帆开放平台
+DOMAIN,qianfan.baidubce.com,China
+# 2026-12-15 | 腾讯元器主机
+DOMAIN,yuanqi.tencent.com,China
+# 2026-12-15 | Qoder 国内开发插件下载
+DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,China
+# 2026-12-15 | 有道 AI 入口
+DOMAIN,ai.youdao.com,China
+# 2026-12-15 | 有道开放 API
+DOMAIN,openapi.youdao.com,China
+# 2026-12-15 | 有道知识库
+DOMAIN,qanything.youdao.com,China
+# 2026-12-15 | 有道模型服务
+DOMAIN,tokenplan.youdao.com,China
+# 2026-12-15 | 有道 AI 静态资源
+DOMAIN,aicloud-fe.ydstatic.com,China
+
+# 苹果中国服务与更新
+# 2026-12-15 | 苹果中国站
+DOMAIN-SUFFIX,apple.com.cn,China
+# 2026-12-15 | 中国大陆 iCloud
+DOMAIN-SUFFIX,icloud.com.cn,China
+# 2026-12-15 | 中国大陆 iCloud 内容
+DOMAIN-SUFFIX,icloud-content.com.cn,China
+# 2026-12-15 | 中国大陆 iCloud 分区服务
+DOMAIN-SUFFIX,apzones.com,China
+# 2026-12-15 | 苹果系统更新 HTTPS 下载
+DOMAIN,updates.cdn-apple.com,China
+# 2026-12-15 | 苹果系统更新 HTTP 下载
+DOMAIN,updates-http.cdn-apple.com,China
+# 2026-12-15 | 苹果运营商配置更新
+DOMAIN,appldnld.apple.com,China
+# 2026-12-15 | macOS 更新 CDN
+DOMAIN,swcdn.apple.com,China
+# 2026-12-15 | macOS 更新分发
+DOMAIN,swdist.apple.com,China
+# 2026-12-15 | macOS 更新下载
+DOMAIN,swdownload.apple.com,China
+
+# Office 下载
+# 2026-12-15 | Office 下载
+DOMAIN,officecdn.microsoft.com,China
+# 2026-12-15 | Office for Mac 下载
+DOMAIN,officecdnmac.microsoft.com,China
+# 2026-12-15 | Office CDN 下载
+DOMAIN,officecdn-microsoft-com.akamaized.net,China
