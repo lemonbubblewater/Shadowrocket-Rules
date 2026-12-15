@@ -76,6 +76,14 @@ class Validation(unittest.TestCase):
 
 
 class Monitor(unittest.TestCase):
+    @patch('builtins.print')
+    def test_report_distinguishes_unavailable_lists(self, log):
+        drift.report({'Lan':None}, {'HTTP 404, curl 22':['Lan']}, [])
+        summary = '\n'.join(c.args[0] for c in log.call_args_list)
+        self.assertIn('无法判断',summary)
+        self.assertIn('HTTP 404',summary)
+        self.assertNotIn('0 项',summary)
+
     @patch('scripts.drift.subprocess.run')
     def test_download_status(self, run):
         run.return_value.returncode = 0

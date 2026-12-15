@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 import re
 import subprocess
-import sys
+from collections import defaultdict
 from zipfile import ZipFile
 from scripts.build import ROOT, parse
 
@@ -32,14 +32,15 @@ def download(name):
     try:
         proc = subprocess.run([
             'curl', '-q', '--proto', '=https', '--silent', '--show-error', '--fail',
-            '--user-agent', AGENT,
+            '--http1.1', '--compressed', '--user-agent', AGENT,
+            '--header', 'Accept: text/plain, */*;q=0.1',
             '--connect-timeout', '8', '--max-time', '25', '--retry', '2',
             '--max-filesize', str(LIMIT), '--write-out', '%{http_code}', REMOTE+name,
         ], stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=88)
     except (OSError,subprocess.TimeoutExpired) as exc:
         raise OSError(type(exc).__name__) from exc
     status = proc.stdout[-3:]
-    if proc.returncode or proc.stdout[-3:] != b'200' or len(proc.stdout)>LIMIT+3:
+    if proc.returncode or status != b'200' or len(proc.stdout)>LIMIT+3:
         code = status.decode() if len(status)==3 and status.isdigit() else 'unknown'
         raise OSError(f'HTTP {code}, curl {proc.returncode}')
     return proc.stdout[:-3]
@@ -119,13 +120,33 @@ def collect(snapshot=None):
                     data=archive.read(name)
             else:
                 data=download(name)
-            return inspect(data,rules)
+            return inspect(data,rules), None
         except (ValueError,KeyError,OSError) as exc:
-            detail = str(exc) if isinstance(exc, OSError) else '文件缺失或格式异常'
-            print(f'{name}: {detail}', file=sys.stderr)
-            return None
-    with ThreadPoolExecutor(max_workers=5) as pool:
-        return rules,dict(zip(names,pool.map(one,names)))
+            detail = str(exc) if not snapshot and isinstance(exc, OSError) else '文件缺失或格式异常'
+            return None, detail
+    errors = defaultdict(list)
+    current = {}
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        for name, (data, error) in zip(names, pool.map(one,names)):
+            current[name] = data
+            if error:
+                errors[error].append(name.split('_')[0])
+    return rules, current, errors
+
+
+def report(current, errors, alerts):
+    ok = sum(v is not None for v in current.values())
+    print(f'成功读取 {ok}/{len(current)} 份公共表。')
+    if ok:
+        print(f'已读取的表中有 {len(alerts)} 项需要复核。')
+    else:
+        print('未能获取任何公共表，本次无法判断规则是否变化。')
+    if errors:
+        print('以下规则表未参与比较，请核对下载状态。')
+        for detail, names in errors.items():
+            print(f'- {detail}（{len(names)} 份） ' + '、'.join(names))
+    for line in alerts[:150]:
+        print('- '+line)
 
 
 def main():
@@ -133,7 +154,7 @@ def main():
     cli.add_argument('--snapshot',type=Path)
     cli.add_argument('--print-baseline',action='store_true')
     args=cli.parse_args()
-    active,current=collect(args.snapshot)
+    active,current,errors=collect(args.snapshot)
     if args.print_baseline:
         if any(v is None for v in current.values()):
             raise ValueError('不能用不完整数据建立基准')
@@ -144,11 +165,10 @@ def main():
         raise ValueError('公开规则文件与审查基准不符')
     alerts=[]
     for name, data in current.items():
-        alerts.extend(compare(name.split('_')[0],old[name],data,active))
-    print('已读取 %s/30 份公共表，需检查 %s 项。' % (sum(x is not None for x in current.values()),len(alerts)))
-    for line in alerts[:150]:
-        print('- '+line)
-    if alerts:
+        if data is not None:
+            alerts.extend(compare(name.split('_')[0],old[name],data,active))
+    report(current,errors,alerts)
+    if errors or alerts:
         raise SystemExit(1)
 
 
