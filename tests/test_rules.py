@@ -1,5 +1,6 @@
 import json
 import unittest
+from unittest.mock import patch
 
 from scripts import build, drift
 
@@ -75,6 +76,17 @@ class Validation(unittest.TestCase):
 
 
 class Monitor(unittest.TestCase):
+    @patch('scripts.drift.subprocess.run')
+    def test_download_status(self, run):
+        run.return_value.returncode = 0
+        run.return_value.stdout = b'DOMAIN,example.org\n200'
+        self.assertEqual(drift.download('sample.list'), b'DOMAIN,example.org\n')
+        for code, rc in [(b'403',22),(b'302',0),(b'000',6)]:
+            run.return_value.stdout = b'untrusted response' + code
+            run.return_value.returncode = rc
+            with self.assertRaisesRegex(OSError, f'^HTTP {code.decode()}, curl {rc}$'):
+                drift.download('sample.list')
+
     def test_public_sources(self):
         self.assertEqual(set(drift.files()),set(json.loads(drift.BASELINE.read_text())))
 

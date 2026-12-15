@@ -6,10 +6,12 @@ import json
 from pathlib import Path
 import re
 import subprocess
+import sys
 from zipfile import ZipFile
 from scripts.build import ROOT, parse
 
 REMOTE = 'https://magicrule.pages.dev/data/_shared/artifacts/'
+AGENT = 'Shadowrocket-Rules/1.0 (+https://github.com/lemonbubblewater/Shadowrocket-Rules)'
 BASELINE = ROOT/'tests/upstream-baseline.json'
 NONDOMAIN = {'USER-AGENT','URL-REGEX','PROCESS-NAME'}
 DOMAINS = {'DOMAIN','DOMAIN-SUFFIX','DOMAIN-KEYWORD'}
@@ -30,13 +32,16 @@ def download(name):
     try:
         proc = subprocess.run([
             'curl', '-q', '--proto', '=https', '--silent', '--show-error', '--fail',
+            '--user-agent', AGENT,
             '--connect-timeout', '8', '--max-time', '25', '--retry', '2',
             '--max-filesize', str(LIMIT), '--write-out', '%{http_code}', REMOTE+name,
         ], stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=88)
-    except (OSError,subprocess.TimeoutExpired):
-        return None
+    except (OSError,subprocess.TimeoutExpired) as exc:
+        raise OSError(type(exc).__name__) from exc
+    status = proc.stdout[-3:]
     if proc.returncode or proc.stdout[-3:] != b'200' or len(proc.stdout)>LIMIT+3:
-        return None
+        code = status.decode() if len(status)==3 and status.isdigit() else 'unknown'
+        raise OSError(f'HTTP {code}, curl {proc.returncode}')
     return proc.stdout[:-3]
 
 
@@ -115,7 +120,9 @@ def collect(snapshot=None):
             else:
                 data=download(name)
             return inspect(data,rules)
-        except (ValueError,KeyError,OSError):
+        except (ValueError,KeyError,OSError) as exc:
+            detail = str(exc) if isinstance(exc, OSError) else '文件缺失或格式异常'
+            print(f'{name}: {detail}', file=sys.stderr)
             return None
     with ThreadPoolExecutor(max_workers=5) as pool:
         return rules,dict(zip(names,pool.map(one,names)))

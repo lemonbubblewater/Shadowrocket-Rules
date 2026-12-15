@@ -15,7 +15,7 @@ concurrency:
 jobs:
   inspect:
     if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
+    runs-on: macos-latest
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v6
@@ -26,8 +26,9 @@ jobs:
         shell: bash
         run: |
           set -o pipefail
-          python3 -B -m scripts.drift | tee "$RUNNER_TEMP/report.txt"
+          python3 -B -m scripts.drift 2>&1 | tee "$RUNNER_TEMP/report.txt" || result=$?
           cat "$RUNNER_TEMP/report.txt" >> "$GITHUB_STEP_SUMMARY"
+          exit "${result:-0}"
       - name: Report changes or retrieval errors in one open issue
         if: failure() && steps.scan.outcome == 'failure'
         env:
