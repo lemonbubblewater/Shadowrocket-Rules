@@ -163,6 +163,10 @@ DOMAIN-SUFFIX,icloud.com.cn,China
 DOMAIN-SUFFIX,icloud-content.com.cn,China
 # 2026-12-15 | 中国大陆 iCloud 分区服务
 DOMAIN-SUFFIX,apzones.com,China
+# 2026-12-18 | iCloud 通用服务，含 iCloud 专用代理入口
+DOMAIN-SUFFIX,icloud.com,China
+# 2026-12-18 | iCloud 内容上传与下载
+DOMAIN-SUFFIX,icloud-content.com,China
 # 2026-12-15 | 苹果系统更新 HTTPS 下载
 DOMAIN,updates.cdn-apple.com,China
 # 2026-12-15 | 苹果系统更新 HTTP 下载
