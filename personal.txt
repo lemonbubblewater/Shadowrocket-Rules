@@ -27,6 +27,8 @@ DOMAIN,adash.m.taobao.com,REJECT
 DOMAIN,o207216.ingest.sentry.io,AI
 # 2026-12-15 | ChatGPT 错误上报，优先于通用 Sentry
 DOMAIN,o33249.ingest.sentry.io,AI
+# 2026-12-30 | ChatGPT 错误上报美国区域入口，优先于通用 Sentry
+DOMAIN,o33249.ingest.us.sentry.io,AI
 
 # 共享服务
 # 2026-12-15 | Stripe 支付接口
@@ -81,8 +83,8 @@ DOMAIN-SUFFIX,cozebaas.cn,China
 DOMAIN-SUFFIX,cozefn.cn,China
 # 2026-12-15 | 扣子开发环境
 DOMAIN-SUFFIX,cozeide.cn,China
-# 2026-12-15 | MiniMax 国内 API
-DOMAIN,api.minimaxi.com,China
+# 2026-12-30 | MiniMax 国内站、开放平台与 API
+DOMAIN-SUFFIX,minimaxi.com,China
 
 # 百炼与千问
 # 2026-12-15 | 千问国内站
@@ -95,6 +97,34 @@ DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com,China
 DOMAIN,dashscope.aliyuncs.com,China
 # 2026-12-15 | 百炼国内控制台
 DOMAIN,bailian.console.aliyun.com,China
+# 2026-12-30 | 阿里百炼各国内地域的结果文件，仅匹配具体 OSS 主机
+DOMAIN,dashscope-result-bj.oss-cn-beijing.aliyuncs.com,China
+# 2026-12-30 | 阿里百炼各国内地域的结果文件，仅匹配具体 OSS 主机
+DOMAIN,dashscope-result-cd.oss-cn-chengdu.aliyuncs.com,China
+# 2026-12-30 | 阿里百炼各国内地域的结果文件，仅匹配具体 OSS 主机
+DOMAIN,dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com,China
+# 2026-12-30 | 阿里百炼各国内地域的结果文件，仅匹配具体 OSS 主机
+DOMAIN,dashscope-result-hy.oss-cn-heyuan.aliyuncs.com,China
+# 2026-12-30 | 阿里百炼各国内地域的结果文件，仅匹配具体 OSS 主机
+DOMAIN,dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com,China
+# 2026-12-30 | 阿里百炼各国内地域的结果文件，仅匹配具体 OSS 主机
+DOMAIN,dashscope-result-sh.oss-cn-shanghai.aliyuncs.com,China
+# 2026-12-30 | 阿里百炼各国内地域的结果文件，仅匹配具体 OSS 主机
+DOMAIN,dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com,China
+# 2026-12-30 | 阿里百炼各国内地域的结果文件，仅匹配具体 OSS 主机
+DOMAIN,dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com,China
+# 2026-12-30 | 阿里百炼各国内地域的结果文件，仅匹配具体 OSS 主机
+DOMAIN,dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com,China
+# 2026-12-30 | 阿里百炼各国内地域的结果文件，仅匹配具体 OSS 主机
+DOMAIN,dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com,China
+# 2026-12-30 | 阿里语音北京、上海和深圳接口
+DOMAIN,nls-gateway-cn-beijing.aliyuncs.com,China
+# 2026-12-30 | 阿里语音北京、上海和深圳接口
+DOMAIN,nls-gateway-cn-shanghai.aliyuncs.com,China
+# 2026-12-30 | 阿里语音北京、上海和深圳接口
+DOMAIN,nls-gateway-cn-shenzhen.aliyuncs.com,China
+# 2026-12-30 | 阿里语音北京、上海和深圳接口
+DOMAIN,nls-meta.cn-shanghai.aliyuncs.com,China
 # 2026-12-15 | 百炼新加坡业务空间
 DOMAIN-SUFFIX,ap-southeast-1.maas.aliyuncs.com,AI
 # 2026-12-15 | 百炼美国业务空间
@@ -153,6 +183,64 @@ DOMAIN,qanything.youdao.com,China
 DOMAIN,tokenplan.youdao.com,China
 # 2026-12-15 | 有道 AI 静态资源
 DOMAIN,aicloud-fe.ydstatic.com,China
+# 2026-12-30 | 火山引擎北京地域的生成结果与语音接口
+DOMAIN,ark-acg-cn-beijing.tos-cn-beijing.volces.com,China
+# 2026-12-30 | 火山引擎北京地域的生成结果与语音接口
+DOMAIN,ark-content-generation-cn-beijing.tos-cn-beijing.volces.com,China
+# 2026-12-30 | 火山引擎北京地域的生成结果与语音接口
+DOMAIN,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com,China
+# 2026-12-30 | 火山引擎北京地域的生成结果与语音接口
+DOMAIN,voice.cn-beijing.volces.com,China
+# 2026-12-30 | 百度文心与语音接口
+DOMAIN,aip.baidubce.com,China
+# 2026-12-30 | 百度文心与语音接口
+DOMAIN,tsn.baidu.com,China
+# 2026-12-30 | 百度文心与语音接口
+DOMAIN,wenxin.baidu.com,China
+# 2026-12-30 | 腾讯语音国内地域接口，仅匹配列出的城市
+DOMAIN,tts.ap-beijing.tencentcloudapi.com,China
+# 2026-12-30 | 腾讯语音国内地域接口，仅匹配列出的城市
+DOMAIN,tts.ap-chengdu.tencentcloudapi.com,China
+# 2026-12-30 | 腾讯语音国内地域接口，仅匹配列出的城市
+DOMAIN,tts.ap-chongqing.tencentcloudapi.com,China
+# 2026-12-30 | 腾讯语音国内地域接口，仅匹配列出的城市
+DOMAIN,tts.ap-guangzhou.tencentcloudapi.com,China
+# 2026-12-30 | 腾讯语音国内地域接口，仅匹配列出的城市
+DOMAIN,tts.ap-nanjing.tencentcloudapi.com,China
+# 2026-12-30 | 腾讯语音国内地域接口，仅匹配列出的城市
+DOMAIN,tts.ap-shanghai-fsi.tencentcloudapi.com,China
+# 2026-12-30 | 腾讯语音国内地域接口，仅匹配列出的城市
+DOMAIN,tts.ap-shanghai.tencentcloudapi.com,China
+# 2026-12-30 | 腾讯语音国内地域接口，仅匹配列出的城市
+DOMAIN,tts.ap-shenzhen-fsi.tencentcloudapi.com,China
+# 2026-12-30 | 腾讯语音国内地域接口，仅匹配列出的城市
+DOMAIN,vrs.ap-beijing.tencentcloudapi.com,China
+# 2026-12-30 | 腾讯语音国内地域接口，仅匹配列出的城市
+DOMAIN,vrs.ap-chengdu.tencentcloudapi.com,China
+# 2026-12-30 | 腾讯语音国内地域接口，仅匹配列出的城市
+DOMAIN,vrs.ap-chongqing.tencentcloudapi.com,China
+# 2026-12-30 | 腾讯语音国内地域接口，仅匹配列出的城市
+DOMAIN,vrs.ap-guangzhou.tencentcloudapi.com,China
+# 2026-12-30 | 腾讯语音国内地域接口，仅匹配列出的城市
+DOMAIN,vrs.ap-nanjing.tencentcloudapi.com,China
+# 2026-12-30 | 腾讯语音国内地域接口，仅匹配列出的城市
+DOMAIN,vrs.ap-shanghai-fsi.tencentcloudapi.com,China
+# 2026-12-30 | 腾讯语音国内地域接口，仅匹配列出的城市
+DOMAIN,vrs.ap-shanghai.tencentcloudapi.com,China
+# 2026-12-30 | 腾讯语音国内地域接口，仅匹配列出的城市
+DOMAIN,vrs.ap-shenzhen-fsi.tencentcloudapi.com,China
+# 2026-12-30 | 豆包静态资源
+DOMAIN-SUFFIX,doubaocdn.com,China
+
+# 国内音乐与音频
+# 2026-12-30 | 网易云音乐播放与静态资源
+DOMAIN-SUFFIX,music.126.net,China
+# 2026-12-30 | 网易云音乐播放与静态资源
+DOMAIN-SUFFIX,music.163.com,China
+# 2026-12-30 | 网易天音资源
+DOMAIN,tianyin.nos-jd.163yun.com,China
+# 2026-12-30 | 腾讯音乐播放与配置接口
+DOMAIN-SUFFIX,tencentmusic.com,China
 
 # 苹果中国服务与更新
 # 2026-12-15 | 苹果中国站
